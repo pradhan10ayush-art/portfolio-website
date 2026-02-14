@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayush Pradhan | Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h1,h2{
+    font-weight:800;
+}
+
+p{
+    color:#b3b3b3;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:#000;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00bfff;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:100vh;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h2{
+    color:#00bfff;
+    margin:10px 0;
+}
+
+.btn {
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    border:2px solid #00bfff;
+    color:#00bfff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover {
+    background:#00bfff;
+    color:#000;
+    box-shadow:0 0 20px #00bfff;
+}
+
+
+.hero img{
+    width:350px;
+    border-radius:20px;
+    border:3px solid #00bfff;
+}
+
+/* ABOUT */
+.about{
+    background:#111;
+}
+
+/* SKILLS */
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.skill-card{
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 15px #00bfff;
+}
+
+/* SERVICES */
+.services{
+    background:#111;
+}
+
+.service-card{
+    background:#000;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    box-shadow:0 0 15px #8a2be2;
+}
+
+/* PROJECTS */
+.project-card{
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    margin-top:20px;
+}
+
+/* CONTACT */
+.contact form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:20px;
+}
+
+input,textarea{
+    padding:12px;
+    background:#111;
+    border:1px solid #333;
+    color:#fff;
+    border-radius:8px;
+}
+
+input:focus,textarea:focus{
+    outline:none;
+    border:1px solid #00bfff;
+    box-shadow:0 0 10px #00bfff;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    border-top:1px solid #222;
+    margin-top:50px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero img{
+        margin-top:30px;
+        width:250px;
+    }
+}
+</style>.hero-text {
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</head>
+<body>
+
+<nav>
+    <h3>Ayush</h3>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Hi, I'm Ayush Pradhan</h1>
+        <h2><span class="typing"></span></h2>
+        <p>I am an engineering student and aspiring software developer...</p>
+    </div>
+
+    <div class="hero-image">
+        <img src="myphoto.jpeg" alt="Profile Picture">
+    </div>
+
+</section>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am Ayush Pradhan, a B.Tech (1st Year) student at Bennett University.
+        I am currently building my skills in software development and modern web technologies.
+        Passionate about coding and continuously learning new technologies.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Core programming and OOP concepts.</p>
+        </div>
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Problem-solving and scripting.</p>
+        </div>
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Responsive and modern UI styling.</p>
+        </div>
+        <div class="skill-card">
+            <h3>Web Development</h3>
+            <p>Frontend structure and design principles.</p>
+        </div>
+        <div class="skill-card">
+            <h3>Software Development</h3>
+            <p>Structured coding and application logic.</p>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <h2>Services</h2>
+    <div class="skills-container">
+        <div class="service-card">
+            <h3>Frontend Web Development</h3>
+            <p>Responsive and modern UI development.</p>
+        </div>
+        <div class="service-card">
+            <h3>Java Application Development</h3>
+            <p>Core Java applications and projects.</p>
+        </div>
+        <div class="service-card">
+            <h3>Python Programming</h3>
+            <p>Beginner-level Python solutions.</p>
+        </div>
+        <div class="service-card">
+            <h3>Software Projects</h3>
+            <p>Structured beginner-level applications.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects (Coming Soon)</h2>
+    <div class="project-card">01 — Java Console Applications</div>
+    <div class="project-card">02 — Responsive Website Projects</div>
+    <div class="project-card">03 — Python-Based Tools</div>
+    <p style="margin-top:20px;">Currently working on building real-world projects.</p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:pradhan10ayush@gmail.com?subject=Website%20Query&body=Hello%20Ayush,">
+  Contact Me
+</a>
+    <p>Phone: 8708282324</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/ayush-pradhan-a22768395" style="color:#00bfff;">View Profile</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/ayush_pradhan_10?igsh=djd4YWRiaGNkbnQy" style="color:#00bfff;">View Profile</a></p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button class="btn" type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Ayush Pradhan. All rights reserved.
+</footer>
+
+</body>
+</html>
+<script>
+const text = ["Software Developer", "Web Developer", "Java Programmer"];
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+    if(count === text.length){
+        count = 0;
+    }
+    currentText = text[count];
+    letter = currentText.slice(0, ++index);
+
+    document.querySelector(".typing").textContent = letter;
+    if(letter.length === currentText.length){
+        count++;
+        index = 0;
+        setTimeout(type, 1000);
+    } else {
+        setTimeout(type, 100);
+    }
+})();
+</script>
